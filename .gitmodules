@@ -1,0 +1,9 @@
+[submodule "MIPS-Sorting-Visualizer"]
+	path = MIPS-Sorting-Visualizer
+	url = https://github.com/AhmedElrefaeyy/MIPS-Sorting-Visualizer.git
+[submodule "Flame-and-Weather-Detection-System"]
+	path = Flame-and-Weather-Detection-System
+	url = https://github.com/AhmedElrefaeyy/Flame-and-Weather-Detection-System.git
+[submodule "AM-Receiver-Project"]
+	path = AM-Receiver-Project
+	url = https://github.com/AhmedElrefaeyy/AM-Receiver-Project.git
