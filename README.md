@@ -29,6 +29,14 @@ through a speaker.
 
 <img src="https://raw.githubusercontent.com/AhmedElrefaeyy/AM-Receiver-Project/main/docs/circuit-diagram.png" alt="AM Receiver circuit schematic" width="480" />
 
+### [Smart Fan](https://github.com/AhmedElrefaeyy/Smart-Fan)
+
+A Computer Interfacing course project: an Arduino-based fan controller that
+sets its speed from the room temperature, stops when nobody is nearby, and
+sounds an alarm with the fan at full speed when it detects smoke or gas.
+
+<img src="https://raw.githubusercontent.com/AhmedElrefaeyy/Smart-Fan/main/docs/wiring.png" alt="Smart Fan wiring diagram" width="640" />
+
 ## Cloning
 
 Since the projects are submodules, clone with `--recurse-submodules` to pull

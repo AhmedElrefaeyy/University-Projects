@@ -7,3 +7,6 @@
 [submodule "AM-Receiver-Project"]
 	path = AM-Receiver-Project
 	url = https://github.com/AhmedElrefaeyy/AM-Receiver-Project.git
+[submodule "Smart-Fan"]
+	path = Smart-Fan
+	url = https://github.com/AhmedElrefaeyy/Smart-Fan.git
